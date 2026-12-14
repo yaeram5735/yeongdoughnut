@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>영도도넛</title>
+  <!-- 파비콘 -->
+  <link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="images/favicon/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="images/favicon/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="images/favicon/icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/favicon/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/sub2.css">
+  <script src="js/common.js" defer blocking="render"></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <!-- 헤더 -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-header__logo" href="index.html">
+        <img src="images/pc_logo.png" width="150" height="61" alt="영도도넛 홈">
+      </a>
+      <button class="site-header__toggle" type="button" aria-label="주 메뉴"
+        aria-expanded="false" aria-controls="site-navigation">
+        <span class="site-header__toggle-icon" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+      <nav class="site-header__nav" id="site-navigation" aria-label="주 메뉴">
+        <ul class="site-header__links" lang="en">
+          <li><a href="sub3.html">MENU</a></li>
+          <li><a href="sub1.html">BRAND</a></li>
+          <li><a href="sub4.html">SHOP</a></li>
+          <li><a href="sub2.html" aria-current="page">EVENT</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <!-- 서브 페이지 본문 -->
+  <main class="sub2">
+    <!-- 이벤트 비주얼 -->
+    <section class="event-visual" aria-labelledby="event-visual-title" lang="en">
+      <p class="event-visual__tagline">
+        <svg viewBox="0 0 300 76" aria-hidden="true" focusable="false">
+          <defs>
+            <path id="event-visual-arc" d="M 8,66 Q 150,21 292,66"></path>
+            <mask id="event-visual-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="300" height="76">
+              <path class="event-visual__reveal" d="M -48,44 Q 150,-2 348,44"
+                pathLength="1" fill="none" stroke="white" stroke-width="108"></path>
+            </mask>
+          </defs>
+          <text text-anchor="middle" textLength="270" lengthAdjust="spacingAndGlyphs" mask="url(#event-visual-mask)">
+            <textPath href="#event-visual-arc" startOffset="50%">Born in Yeongdo</textPath>
+          </text>
+        </svg>
+        <span class="event-visual__tagline-text">Born in Yeongdo</span>
+      </p>
+      <h1 class="event-visual__title" id="event-visual-title">EVENT</h1>
+    </section>
+    <!-- 이벤트 뉴스 -->
+    <section class="event-news" aria-labelledby="event-news-title">
+      <h2 class="event-news__title" id="event-news-title">영도우넛<strong lang="en">NEWS</strong></h2>
+      <ul class="event-news__grid" role="list">
+        <li class="event-news__card">
+          <button class="event-news__media" type="button" aria-haspopup="dialog" aria-controls="event-news-poster"
+            aria-label="제주 한라봉 포스터 크게 보기">
+            <img src="images/02_jeju_hallabong.png" width="1215" height="1295" alt="" loading="lazy">
+          </button>
+          <div class="event-news__info">
+            <h3>2월 제주 한라봉 출시</h3>
+            <time datetime="2027-01">2027.01</time>
+          </div>
+        </li>
+        <li class="event-news__card">
+          <button class="event-news__media" type="button" aria-haspopup="dialog" aria-controls="event-news-poster"
+            aria-label="임실 치즈 포스터 크게 보기">
+            <img src="images/01_imsil_cheese.png" width="1215" height="1295" alt="" loading="lazy">
+          </button>
+          <div class="event-news__info">
+            <h3>1월 임실 치즈 출시</h3>
+            <time datetime="2026-12">2026.12</time>
+          </div>
+        </li>
+        <li class="event-news__card">
+          <button class="event-news__media" type="button" aria-haspopup="dialog" aria-controls="event-news-poster"
+            aria-label="논산 딸기 포스터 크게 보기">
+            <img src="images/12_nonsan_strawberry.png" width="1215" height="1295" alt="" loading="lazy">
+          </button>
+          <div class="event-news__info">
+            <h3>12월 논산 딸기 출시</h3>
+            <time datetime="2026-11">2026.11</time>
+          </div>
+        </li>
+        <li class="event-news__card">
+          <button class="event-news__media" type="button" aria-haspopup="dialog" aria-controls="event-news-poster"
+            aria-label="청도 감 포스터 크게 보기">
+            <img src="images/11_cheongdo_persimmon.png" width="1215" height="1295" alt="" loading="lazy">
+          </button>
+          <div class="event-news__info">
+            <h3>11월 청도 감 출시</h3>
+            <time datetime="2026-10">2026.10</time>
+          </div>
+        </li>
+        <li class="event-news__card">
+          <button class="event-news__media" type="button" aria-haspopup="dialog" aria-controls="event-news-poster"
+            aria-label="나주 배 포스터 크게 보기">
+            <img src="images/10_naju_pear.png" width="1215" height="1295" alt="" loading="lazy">
+          </button>
+          <div class="event-news__info">
+            <h3>10월 나주 배 출시</h3>
+            <time datetime="2026-09">2026.09</time>
+          </div>
+        </li>
+        <li class="event-news__card">
+          <button class="event-news__media" type="button" aria-haspopup="dialog" aria-controls="event-news-poster"
+            aria-label="공주 밤 포스터 크게 보기">
+            <img src="images/09_gongju_chestnut.png" width="1215" height="1295" alt="" loading="lazy">
+          </button>
+          <div class="event-news__info">
+            <h3>9월 공주 밤 출시</h3>
+            <time datetime="2026-08">2026.08</time>
+          </div>
+        </li>
+      </ul>
+      <dialog class="event-news__dialog" id="event-news-poster" aria-label="뉴스 포스터">
+        <form method="dialog">
+          <button class="event-news__poster-close" type="submit" aria-label="포스터 닫기" autofocus>
+            <img alt="" width="1215" height="1295">
+          </button>
+        </form>
+      </dialog>
+    </section>
+    <!-- 이벤트 시즌 패키지 -->
+    <section class="event-packages" aria-labelledby="event-packages-title">
+      <h2 class="event-packages__title" id="event-packages-title" lang="en">DIP IT, YEONGDO!</h2>
+      <p class="event-packages__subtitle">영도우넛박스</p>
+      <ul class="event-packages__grid" role="list">
+        <li class="event-packages__item">
+          <div class="event-packages__media">
+            <img src="images/pc_event_BOX1.png" width="275" height="173" alt="" loading="lazy">
+          </div>
+          <h3>크리스마스에디션</h3>
+        </li>
+        <li class="event-packages__item">
+          <div class="event-packages__media">
+            <img src="images/pc_event_BOX2.png" width="279" height="186" alt="" loading="lazy">
+          </div>
+          <h3>가을에디션</h3>
+        </li>
+        <li class="event-packages__item">
+          <div class="event-packages__media">
+            <img src="images/pc_event_BOX3.png" width="270" height="176" alt="" loading="lazy">
+          </div>
+          <h3>여름 에디션</h3>
+        </li>
+        <li class="event-packages__item">
+          <div class="event-packages__media">
+            <img src="images/pc_event_BOX4.png" width="279" height="176" alt="" loading="lazy">
+          </div>
+          <h3>봄에디션</h3>
+        </li>
+        <li class="event-packages__item">
+          <div class="event-packages__media">
+            <img src="images/pc_event_BOX5.png" width="295" height="211" alt="" loading="lazy">
+          </div>
+          <h3>오리지널박스</h3>
+        </li>
+      </ul>
+    </section>
+  </main>
+  <!-- 푸터 -->
+  <footer class="site-footer">
+    <div class="site-footer__panel">
+      <a class="site-footer__logo" href="#top">
+        <img src="images/pc_footer_logo%20(1).png" width="891" height="414" alt="영도도넛, 페이지 맨 위로" loading="lazy">
+      </a>
+      <p class="site-footer__slogan" lang="en">
+        <span>BORN IN YEONGDO, BUSAN.</span>
+        <span>PICK IT. DIP IT. DISCOVER LOCAL.</span>
+      </p>
+      <div class="site-footer__details">
+        <ul class="site-footer__info" aria-label="영도도넛 사업자 정보">
+          <li>주소 : 부산광역시 영도구 영선동4가 994</li>
+          <li>대표자 : 장예람</li>
+          <li>사업자등록번호 : 123-45-67000</li>
+          <li>고객센터 : 051-000-0000</li>
+        </ul>
+        <ul class="site-footer__info" aria-label="영도도넛 이메일 문의">
+          <li>이메일 : <a href="mailto:hello@yeongdodoughnut.com">HELLO@YEONGDODOUGHNUT.COM</a></li>
+          <li>제휴 및 입점 문의 : <a href="mailto:partnership@yeongdodoughnut.com">PARTNERSHIP@YEONGDODOUGHNUT.COM</a></li>
+        </ul>
+      </div>
+      <ul class="site-footer__links" aria-label="영도도넛 연락처와 소셜 미디어">
+        <li>
+          <a href="mailto:hello@yeongdodoughnut.com" aria-label="영도도넛에 이메일 보내기">
+            <img src="images/Mail.png" width="25" height="25" alt="" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/yeongdo_doughnut/" target="_blank" rel="noopener noreferrer"
+            aria-label="영도도넛 인스타그램 (새 탭)">
+            <img src="images/Instagram.png" width="25" height="25" alt="" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a href="https://www.youtube.com/results?search_query=%EC%98%81%EB%8F%84%EB%8F%84%EB%84%9B"
+            aria-label="유튜브에서 영도도넛 검색">
+            <img src="images/Youtube.png" width="25" height="25" alt="" loading="lazy">
+          </a>
+        </li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

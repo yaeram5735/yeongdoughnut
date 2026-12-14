@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SHOP | 영도도넛</title>
+  <!-- 파비콘 -->
+  <link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="images/favicon/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="images/favicon/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="images/favicon/icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/favicon/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/sub4.css">
+  <script src="js/common.js" defer blocking="render"></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/sub4.js" defer></script>
+</head>
+<body>
+  <!-- 헤더 -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-header__logo" href="index.html">
+        <img src="images/pc_logo.png" width="150" height="61" alt="영도도넛 홈">
+      </a>
+      <button class="site-header__toggle" type="button" aria-label="주 메뉴"
+        aria-expanded="false" aria-controls="site-navigation">
+        <span class="site-header__toggle-icon" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+      <nav class="site-header__nav" id="site-navigation" aria-label="주 메뉴">
+        <ul class="site-header__links" lang="en">
+          <li><a href="sub3.html">MENU</a></li>
+          <li><a href="sub1.html">BRAND</a></li>
+          <li><a href="sub4.html" aria-current="page">SHOP</a></li>
+          <li><a href="sub2.html">EVENT</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <!-- 서브 페이지 본문 -->
+  <main class="sub4">
+    <!-- SHOP 메인 비주얼 -->
+    <section class="menu-visual shop-visual" aria-labelledby="shop-visual-title">
+      <svg class="menu-visual__tagline" viewBox="0 0 300 76" role="img" aria-label="Born in Yeongdo" lang="en">
+        <defs>
+          <path id="shop-visual-arc" d="M 8,66 Q 150,21 292,66"></path>
+          <mask id="shop-visual-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="300" height="76">
+            <path class="menu-visual__reveal" d="M -48,44 Q 150,-2 348,44"
+              pathLength="1" fill="none" stroke="white" stroke-width="108"></path>
+          </mask>
+        </defs>
+        <text text-anchor="middle" textLength="270" lengthAdjust="spacingAndGlyphs" mask="url(#shop-visual-mask)">
+          <textPath href="#shop-visual-arc" startOffset="50%">Born in Yeongdo</textPath>
+        </text>
+      </svg>
+      <h1 class="menu-visual__title" id="shop-visual-title" lang="en">SHOP</h1>
+    </section>
+
+    <!-- 굿즈 카테고리 탭 -->
+    <div class="menu-categories shop-products__filters" role="group" aria-label="굿즈 카테고리" hidden>
+      <div class="menu-categories__list" lang="en">
+        <button class="menu-categories__item" type="button" data-filter="all" aria-pressed="true" aria-controls="shop-product-grid">ALL</button>
+        <button class="menu-categories__item" type="button" data-filter="keyring" aria-pressed="false" aria-controls="shop-product-grid">KEYRING</button>
+        <button class="menu-categories__item" type="button" data-filter="pouch" aria-pressed="false" aria-controls="shop-product-grid">POUCH</button>
+        <button class="menu-categories__item" type="button" data-filter="mug" aria-pressed="false" aria-controls="shop-product-grid">MUG &amp; GIFT</button>
+      </div>
+    </div>
+
+    <!-- 굿즈 상품 목록 -->
+    <section class="shop-products" id="goods" aria-labelledby="shop-products-title">
+      <div class="shop-products__header">
+        <h2 class="shop-products__title" id="shop-products-title" lang="en">PICK YOUR GOODS!</h2>
+        <p class="shop-products__subtitle">나의 일상에 함께할 영도우넛 친구들</p>
+        <p class="shop-products__status" role="status"></p>
+      </div>
+      <ul class="shop-products__grid" id="shop-product-grid">
+        <li class="shop-products__item" data-category="keyring" data-product="sesame">
+          <picture class="shop-products__photo">
+            <source media="(max-width: 64em)" srcset="images/shop-mobile/black_sesame_keyring_pouch.webp">
+            <img src="images/black_sesame_keyring_pouch.webp" width="1122" height="1402" alt="" loading="lazy" decoding="async">
+          </picture>
+          <h3 class="shop-products__name" lang="en">Black Sesame Keyring Pouch</h3>
+          <p class="shop-products__name-ko">흑임자 키링 파우치</p>
+        </li>
+        <li class="shop-products__item" data-category="keyring" data-product="coffee">
+          <picture class="shop-products__photo">
+            <source media="(max-width: 64em)" srcset="images/shop-mobile/coffee_keyring_pouch.webp">
+            <img src="images/coffee_keyring_pouch.webp" width="1122" height="1402" alt="" loading="lazy" decoding="async">
+          </picture>
+          <h3 class="shop-products__name" lang="en">Coffee Keyring Pouch</h3>
+          <p class="shop-products__name-ko">커피 키링 파우치</p>
+        </li>
+        <li class="shop-products__item" data-category="keyring" data-product="milk">
+          <picture class="shop-products__photo">
+            <source media="(max-width: 64em)" srcset="images/shop-mobile/salted_milk_keyring_pouch.webp">
+            <img src="images/salted_milk_keyring_pouch.webp" width="1122" height="1402" alt="" loading="lazy" decoding="async">
+          </picture>
+          <h3 class="shop-products__name" lang="en">Salted Milk Keyring Pouch</h3>
+          <p class="shop-products__name-ko">소금 우유 키링 파우치</p>
+        </li>
+        <li class="shop-products__item" data-category="keyring" data-product="yuzu">
+          <picture class="shop-products__photo">
+            <source media="(max-width: 64em)" srcset="images/shop-mobile/yuzu_keyring_pouch.webp">
+            <img src="images/yuzu_keyring_pouch.webp" width="1122" height="1402" alt="" loading="lazy" decoding="async">
+          </picture>
+          <h3 class="shop-products__name" lang="en">Yuzu Keyring Pouch</h3>
+          <p class="shop-products__name-ko">유자 키링 파우치</p>
+        </li>
+        <li class="shop-products__item" data-category="pouch" data-product="pencil-case">
+          <picture class="shop-products__photo">
+            <source media="(max-width: 64em)" srcset="images/shop-mobile/orange_clear_pencil_case.webp">
+            <img src="images/orange_clear_pencil_case.webp" width="1774" height="887" alt="" loading="lazy" decoding="async">
+          </picture>
+          <h3 class="shop-products__name" lang="en">Clear Pencil Case</h3>
+          <p class="shop-products__name-ko">투명 필통</p>
+        </li>
+        <li class="shop-products__item" data-category="pouch" data-product="canvas-pouch">
+          <picture class="shop-products__photo">
+            <source media="(max-width: 64em)" srcset="images/shop-mobile/red_canvas_pouch.webp">
+            <img src="images/red_canvas_pouch.webp" width="1536" height="1024" alt="" loading="lazy" decoding="async">
+          </picture>
+          <h3 class="shop-products__name" lang="en">Red Canvas Pouch</h3>
+          <p class="shop-products__name-ko">레드 캔버스 파우치</p>
+        </li>
+        <li class="shop-products__item" data-category="mug" data-product="character-mug">
+          <picture class="shop-products__photo">
+            <source media="(max-width: 64em)" srcset="images/shop-mobile/doughnut_character_mug.webp">
+            <img src="images/doughnut_character_mug.webp" width="1536" height="1024" alt="" loading="lazy" decoding="async">
+          </picture>
+          <h3 class="shop-products__name" lang="en">Doughnut Character Mug</h3>
+          <p class="shop-products__name-ko">도넛 캐릭터 머그</p>
+        </li>
+        <li class="shop-products__item" data-category="mug" data-product="sesame-yuzu-set">
+          <picture class="shop-products__photo">
+            <source media="(max-width: 64em)" srcset="images/shop-mobile/mug_gift_set_black_sesame_yuzu.webp">
+            <img src="images/mug_gift_set_black_sesame_yuzu.webp" width="1535" height="1024" alt="" loading="lazy" decoding="async">
+          </picture>
+          <h3 class="shop-products__name" lang="en">Mug Gift Set</h3>
+          <p class="shop-products__name-ko">머그 세트 (흑임자·유자)</p>
+        </li>
+        <li class="shop-products__item" data-category="mug" data-product="coffee-milk-set">
+          <picture class="shop-products__photo">
+            <source media="(max-width: 64em)" srcset="images/shop-mobile/mug_gift_set_coffee_salted_milk.webp">
+            <img src="images/mug_gift_set_coffee_salted_milk.webp" width="1536" height="1024" alt="" loading="lazy" decoding="async">
+          </picture>
+          <h3 class="shop-products__name" lang="en">Mug Gift Set</h3>
+          <p class="shop-products__name-ko">머그 세트 (커피·소금 우유)</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 하단 브랜드 메시지 -->
+    <section class="shop-memory" aria-labelledby="shop-memory-title">
+      <img class="shop-memory__characters" src="images/pc_menu_doughnut05.png" width="398" height="262" alt="" loading="lazy" decoding="async">
+      <h2 class="shop-memory__title" id="shop-memory-title" lang="en">SMALL GOODS, BIG MEMORIES.</h2>
+      <p class="shop-memory__description">영도에서의 즐거운 기억을 오래도록.</p>
+    </section>
+  </main>
+  <!-- 푸터 -->
+  <footer class="site-footer">
+    <div class="site-footer__panel">
+      <a class="site-footer__logo" href="#top">
+        <img src="images/pc_footer_logo%20(1).png" width="891" height="414" alt="영도도넛, 페이지 맨 위로" loading="lazy">
+      </a>
+      <p class="site-footer__slogan" lang="en">
+        <span>BORN IN YEONGDO, BUSAN.</span>
+        <span>PICK IT. DIP IT. DISCOVER LOCAL.</span>
+      </p>
+      <div class="site-footer__details">
+        <ul class="site-footer__info" aria-label="영도도넛 사업자 정보">
+          <li>주소 : 부산광역시 영도구 영선동4가 994</li>
+          <li>대표자 : 장예람</li>
+          <li>사업자등록번호 : 123-45-67000</li>
+          <li>고객센터 : 051-000-0000</li>
+        </ul>
+        <ul class="site-footer__info" aria-label="영도도넛 이메일 문의">
+          <li>이메일 : <a href="mailto:hello@yeongdodoughnut.com">HELLO@YEONGDODOUGHNUT.COM</a></li>
+          <li>제휴 및 입점 문의 : <a href="mailto:partnership@yeongdodoughnut.com">PARTNERSHIP@YEONGDODOUGHNUT.COM</a></li>
+        </ul>
+      </div>
+      <ul class="site-footer__links" aria-label="영도도넛 연락처와 소셜 미디어">
+        <li>
+          <a href="mailto:hello@yeongdodoughnut.com" aria-label="영도도넛에 이메일 보내기">
+            <img src="images/Mail.png" width="25" height="25" alt="" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/yeongdo_doughnut/" target="_blank" rel="noopener noreferrer"
+            aria-label="영도도넛 인스타그램 (새 탭)">
+            <img src="images/Instagram.png" width="25" height="25" alt="" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a href="https://www.youtube.com/results?search_query=%EC%98%81%EB%8F%84%EB%8F%84%EB%84%9B"
+            aria-label="유튜브에서 영도도넛 검색">
+            <img src="images/Youtube.png" width="25" height="25" alt="" loading="lazy">
+          </a>
+        </li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

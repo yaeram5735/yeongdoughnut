@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>영도도넛</title>
+  <!-- 파비콘 -->
+  <link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="images/favicon/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="images/favicon/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="images/favicon/icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/favicon/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/main.css">
+  <script src="js/common.js" defer blocking="render"></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <!-- 헤더 -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-header__logo" href="index.html">
+        <img src="images/pc_logo.png" width="150" height="61" alt="영도도넛 홈">
+      </a>
+      <button class="site-header__toggle" type="button" aria-label="주 메뉴"
+        aria-expanded="false" aria-controls="site-navigation">
+        <span class="site-header__toggle-icon" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+      <nav class="site-header__nav" id="site-navigation" aria-label="주 메뉴">
+        <ul class="site-header__links" lang="en">
+          <li><a href="sub3.html">MENU</a></li>
+          <li><a href="sub1.html" aria-current="page">BRAND</a></li>
+          <li><a href="sub4.html">SHOP</a></li>
+          <li><a href="sub2.html">EVENT</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <!-- 서브 페이지 본문 -->
+  <main class="sub1">
+    <!-- 브랜드스토리 비주얼 -->
+    <section class="brand-visual" aria-labelledby="brand-visual-title">
+      <div class="brand-visual__stage">
+        <div class="brand-visual__center">
+          <h1 class="brand-visual__title" id="brand-visual-title" lang="en">
+            <span>Pick it!<br>Dip it!</span>
+            <img src="images/pc_ourstoty_character.png" width="332" height="223" alt="">
+            <span class="brand-visual__tagline">Discover<br>Local.</span>
+          </h1>
+        </div>
+        <ul class="brand-visual__cards">
+          <li class="brand-visual__slot brand-visual__slot--photo">
+            <img class="brand-visual__card" src="images/pc_brand%20story_01.png" width="389" height="502"
+              alt="휴대폰으로 도넛과 디핑 소스 상자를 촬영하는 모습">
+          </li>
+          <li class="brand-visual__slot brand-visual__slot--diplog">
+            <div class="brand-visual__card brand-visual__diplog" lang="en">
+              <span>Diplog</span>
+            </div>
+          </li>
+          <li class="brand-visual__slot brand-visual__slot--dipster">
+            <div class="brand-visual__card brand-visual__dipster" lang="en">
+              <img src="images/pc_brand%20story_11.png" width="383" height="519" alt="">
+              <span>Dipster</span>
+            </div>
+          </li>
+          <li class="brand-visual__slot brand-visual__slot--store">
+            <img class="brand-visual__card" src="images/pc_brand%20story_02.png" width="383" height="519"
+              alt="노란 외벽과 도넛 캐릭터 간판이 있는 영도도넛 매장 외관">
+          </li>
+          <li class="brand-visual__slot brand-visual__slot--display">
+            <img class="brand-visual__card" src="images/pc_brand%20story_03.png" width="389" height="478"
+              alt="영도도넛 매장 진열대에 놓인 도넛">
+          </li>
+        </ul>
+      </div>
+    </section>
+    <!-- 브랜드스토리 제조과정 -->
+    <section class="brand-process" aria-labelledby="brand-process-title">
+      <div class="brand-process__inner">
+        <h2 class="brand-process__title" id="brand-process-title">
+          반죽부터 디핑까지,<br>영도우넛이 만들어지는 순간
+        </h2>
+        <div class="brand-process__rail" role="region" aria-label="도넛 제조 단계" tabindex="0">
+          <ol class="brand-process__track" role="list">
+            <li class="brand-process__card">
+              <img class="brand-process__photo" src="images/pc_brand%20story_05.png" width="383" height="519"
+                alt="" loading="lazy" draggable="false">
+              <span class="brand-process__number" aria-hidden="true">1</span>
+              <div class="brand-process__copy">
+                <h3 lang="en">KNEADING THE DOUGH</h3>
+                <p>부드러운 도넛 반죽 만들기</p>
+              </div>
+            </li>
+            <li class="brand-process__card">
+              <img class="brand-process__photo" src="images/pc_brand%20story_06.png" width="383" height="519"
+                alt="" loading="lazy" draggable="false">
+              <span class="brand-process__number" aria-hidden="true">2</span>
+              <div class="brand-process__copy">
+                <h3 lang="en">SHAPE THE DONUTS</h3>
+                <p>작고 통통한 미니 링 도넛 성형하기</p>
+              </div>
+            </li>
+            <li class="brand-process__card brand-process__card--baked">
+              <span class="brand-process__number" aria-hidden="true">3</span>
+              <div class="brand-process__copy">
+                <h3 lang="en">FRESHLY BAKED</h3>
+                <p>오븐에서 노릇하게 구워내기</p>
+              </div>
+            </li>
+            <li class="brand-process__card">
+              <img class="brand-process__photo" src="images/pc_brand%20story_08.png" width="383" height="519"
+                alt="" loading="lazy" draggable="false">
+              <span class="brand-process__number" aria-hidden="true">4</span>
+              <div class="brand-process__copy">
+                <h3 lang="en">PICK &amp; DIP</h3>
+              </div>
+            </li>
+          </ol>
+        </div>
+        <a class="brand-process__menu" href="index.html#menu" lang="en">SEE THE MENU</a>
+      </div>
+    </section>
+    <!-- 브랜드스토리 매장 위치 전환 -->
+    <div class="brand-location-transition">
+      <!-- 브랜드스토리 도넛 특징 -->
+      <section class="doughnut-features" aria-label="도넛 특징">
+        <div class="doughnut-features__stage">
+          <div class="doughnut-features__art">
+            <span class="doughnut-features__shadow" aria-hidden="true"></span>
+            <img class="doughnut-features__doughnut" src="images/pc_brand%20story_09.png" width="695" height="704"
+              alt="한입 베어 문 미니 링 도넛" loading="lazy">
+            <svg class="doughnut-features__arrows" viewBox="0 0 1200 1050" aria-hidden="true" focusable="false">
+              <g>
+                <path pathLength="1" d="M213 260 C213 315 238 365 296 362"/>
+                <path d="m286 353 10 9-9 10"/>
+              </g>
+              <g>
+                <path pathLength="1" d="M970 236 C984 297 961 346 919 366"/>
+                <path d="m925 354-6 12 12 6"/>
+              </g>
+              <g>
+                <path pathLength="1" d="M266 745 C278 689 335 650 408 644 S553 634 583 570"/>
+                <path d="m570 574 13-4 4 13"/>
+              </g>
+              <g>
+                <path pathLength="1" d="M913 752 C907 717 866 691 820 678"/>
+                <path d="m832 671-12 7 8 11"/>
+              </g>
+            </svg>
+          </div>
+          <ul class="doughnut-features__notes" aria-label="도넛의 식감과 모양">
+            <li>겉은 살짝 노릇하고<br>매끄러운 구운 표면</li>
+            <li>속은 촉촉하고<br>소스 없이도 느껴지는<br>도넛 본연의 맛</li>
+            <li>가운데 구멍은<br>작지만 확실하게</li>
+            <li>너무 얇지 않은<br>통통한 형태</li>
+          </ul>
+          <div class="doughnut-features__measure">
+            <svg class="doughnut-features__measure-line" viewBox="0 0 658 24" aria-hidden="true" focusable="false">
+              <path d="M3 12h652" stroke-dasharray="3 9"/>
+              <path d="m11 3-9 9 9 9m636-18 9 9-9 9"/>
+            </svg>
+            <p>약 3.5 ~ 4CM</p>
+          </div>
+        </div>
+      </section>
+      <!-- 브랜드스토리 매장 위치 -->
+      <section class="brand-location" id="brand-location" aria-labelledby="brand-location-title">
+        <div class="brand-location__inner">
+          <h2 class="brand-location__title" id="brand-location-title">
+            <span lang="en">LOCATION</span>
+            영도우넛
+          </h2>
+          <address class="brand-location__address">
+            <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+              <path d="M24 45S6 32 6 19a18 18 0 0 1 36 0C42 32 24 45 24 45Z"/>
+              <circle cx="24" cy="19" r="6"/>
+            </svg>
+            <span class="brand-location__address-text">부산광역시 영도구 영선동4가 994</span>
+          </address>
+          <div class="brand-location__panel">
+            <picture class="brand-location__photo-wrap">
+              <source media="(max-width: 48em)" type="image/png"
+                srcset="images/YEONGDO%20DOUGHNUT%20STORE.png" width="1920" height="1072">
+              <img class="brand-location__photo" src="images/pc_brand%20story_10.png" width="470" height="630"
+                alt="영도우넛 간판과 빨간 차양이 있는 매장 외관" loading="lazy">
+            </picture>
+            <div class="brand-location__map">
+              <iframe class="brand-location__frame" title="영도우넛 매장 위치 Google 지도" loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen hidden></iframe>
+              <noscript><p>지도를 보려면 브라우저에서 자바스크립트를 켜 주세요.</p></noscript>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <!-- 푸터 -->
+  <footer class="site-footer">
+    <div class="site-footer__panel">
+      <a class="site-footer__logo" href="#top">
+        <img src="images/pc_footer_logo%20(1).png" width="891" height="414" alt="영도도넛, 페이지 맨 위로" loading="lazy">
+      </a>
+      <p class="site-footer__slogan" lang="en">
+        <span>BORN IN YEONGDO, BUSAN.</span>
+        <span>PICK IT. DIP IT. DISCOVER LOCAL.</span>
+      </p>
+      <div class="site-footer__details">
+        <ul class="site-footer__info" aria-label="영도도넛 사업자 정보">
+          <li>주소 : 부산광역시 영도구 영선동4가 994</li>
+          <li>대표자 : 장예람</li>
+          <li>사업자등록번호 : 123-45-67000</li>
+          <li>고객센터 : 051-000-0000</li>
+        </ul>
+        <ul class="site-footer__info" aria-label="영도도넛 이메일 문의">
+          <li>이메일 : <a href="mailto:hello@yeongdodoughnut.com">HELLO@YEONGDODOUGHNUT.COM</a></li>
+          <li>제휴 및 입점 문의 : <a href="mailto:partnership@yeongdodoughnut.com">PARTNERSHIP@YEONGDODOUGHNUT.COM</a></li>
+        </ul>
+      </div>
+      <ul class="site-footer__links" aria-label="영도도넛 연락처와 소셜 미디어">
+        <li>
+          <a href="mailto:hello@yeongdodoughnut.com" aria-label="영도도넛에 이메일 보내기">
+            <img src="images/Mail.png" width="25" height="25" alt="" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/yeongdo_doughnut/" target="_blank" rel="noopener noreferrer"
+            aria-label="영도도넛 인스타그램 (새 탭)">
+            <img src="images/Instagram.png" width="25" height="25" alt="" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a href="https://www.youtube.com/results?search_query=%EC%98%81%EB%8F%84%EB%8F%84%EB%84%9B"
+            aria-label="유튜브에서 영도도넛 검색">
+            <img src="images/Youtube.png" width="25" height="25" alt="" loading="lazy">
+          </a>
+        </li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

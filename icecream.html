@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>아이스크림 | 영도도넛</title>
+  <!-- 파비콘 -->
+  <link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="images/favicon/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="images/favicon/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="images/favicon/icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/favicon/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/main.css">
+  <script src="js/common.js" defer blocking="render"></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <!-- 헤더 -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-header__logo" href="index.html">
+        <img src="images/pc_logo.png" width="150" height="61" alt="영도도넛 홈">
+      </a>
+      <button class="site-header__toggle" type="button" aria-label="주 메뉴"
+        aria-expanded="false" aria-controls="site-navigation">
+        <span class="site-header__toggle-icon" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+      <nav class="site-header__nav" id="site-navigation" aria-label="주 메뉴">
+        <ul class="site-header__links" lang="en">
+          <li><a href="sub3.html" aria-current="true">MENU</a></li>
+          <li><a href="sub1.html">BRAND</a></li>
+          <li><a href="sub4.html">SHOP</a></li>
+          <li><a href="sub2.html">EVENT</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <!-- 아이스크림 본문 -->
+  <main class="icecream-page">
+    <!-- 아이스크림 비주얼 -->
+    <section class="menu-visual" aria-labelledby="icecream-visual-title" lang="en">
+      <svg class="menu-visual__tagline" viewBox="0 0 300 76" role="img" aria-label="Born in Yeongdo">
+        <defs>
+          <path id="icecream-visual-arc" d="M 8,66 Q 150,21 292,66"></path>
+          <mask id="icecream-visual-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="300" height="76">
+            <path class="menu-visual__reveal" d="M -48,44 Q 150,-2 348,44"
+              pathLength="1" fill="none" stroke="white" stroke-width="108"></path>
+          </mask>
+        </defs>
+        <text text-anchor="middle" textLength="270" lengthAdjust="spacingAndGlyphs" mask="url(#icecream-visual-mask)">
+          <textPath href="#icecream-visual-arc" startOffset="50%">Born in Yeongdo</textPath>
+        </text>
+      </svg>
+      <h1 class="menu-visual__title" id="icecream-visual-title">MENU</h1>
+    </section>
+
+    <!-- 아이스크림 메뉴탭 -->
+    <nav class="menu-categories menu-categories--icecream" id="menu-categories" aria-label="메뉴 카테고리">
+      <div class="menu-categories__list" lang="en">
+        <a class="menu-categories__item" href="sub3.html#menu-categories">DOUGHNUT</a>
+        <a class="menu-categories__item" href="icecream.html" aria-current="page">ICECREAM</a>
+        <a class="menu-categories__item" href="sub5.html#menu-categories">CHIP</a>
+        <a class="menu-categories__item" href="sub6.html#menu-categories">DIPPING SAUCE</a>
+      </div>
+    </nav>
+
+    <!-- 아이스크림 제품목록 -->
+    <section class="product-list product-list--icecream" data-menu-products="icecream" aria-labelledby="icecream-menu-title">
+      <div class="product-list__panel">
+        <h2 class="product-list__title" id="icecream-menu-title" lang="en">Icecream</h2>
+        <ul class="product-list__grid"></ul>
+      </div>
+
+      <template class="product-list__card-template">
+        <li>
+          <button class="product-list__card" type="button" aria-pressed="false">
+            <span class="product-list__photo"><img alt="" decoding="async" loading="lazy"></span>
+            <span class="product-list__name">
+              <span class="product-list__name-ko"></span>
+              <span class="product-list__name-en" lang="en"></span>
+            </span>
+          </button>
+        </li>
+      </template>
+    </section>
+
+    <!-- 아이스크림 디핑소스 배너 -->
+    <section class="icecream-pour" aria-labelledby="icecream-pour-title">
+      <h2 class="icecream-pour__title" id="icecream-pour-title" lang="en">
+        <span class="icecream-pour__script">Pick it! Dip it!</span>
+        <span>DISCOVER LOCAL.</span>
+      </h2>
+      <p class="icecream-pour__description" id="icecream-pour-description">스윽 끌어당겨 내 입맛대로 즐기는 디핑 소스</p>
+
+      <div class="icecream-pour__stage" aria-describedby="icecream-pour-description">
+        <button class="icecream-pour__sauce icecream-pour__sauce--sesame" type="button" data-topping="sesame" aria-pressed="false">
+          <img src="images/pc_menu_doughnut07.png" width="292" height="292" alt="" draggable="false">
+          <span>깡깡이 흑임자 딥</span>
+        </button>
+        <button class="icecream-pour__sauce icecream-pour__sauce--milk" type="button" data-topping="milk" aria-pressed="false">
+          <img src="images/pc_menu_doughnut09.png" width="293" height="292" alt="" draggable="false">
+          <span>영도 소금 우유 딥</span>
+        </button>
+
+        <div class="icecream-pour__target">
+          <img class="icecream-pour__scoop" src="images/pc_menu_icecream05%20(1).png" width="654" height="654"
+            alt="" data-scoop="plain" data-visible draggable="false">
+          <img class="icecream-pour__scoop" src="images/pc_menu_icecream05%20(2).png" width="654" height="654"
+            alt="" data-scoop="sesame" draggable="false">
+          <img class="icecream-pour__scoop" src="images/pc_menu_icecream05%20(6).png" width="654" height="654"
+            alt="" data-scoop="milk" draggable="false">
+          <img class="icecream-pour__scoop" src="images/pc_menu_icecream05%20(5).png" width="654" height="654"
+            alt="" data-scoop="yuja" draggable="false">
+          <img class="icecream-pour__scoop" src="images/pc_menu_icecream05%20(3).png" width="654" height="654"
+            alt="" data-scoop="coffee" draggable="false">
+        </div>
+
+        <button class="icecream-pour__sauce icecream-pour__sauce--yuja" type="button" data-topping="yuja" aria-pressed="false">
+          <img src="images/pc_menu_doughnut08.png" width="292" height="292" alt="" draggable="false">
+          <span>태종대 유자 딥</span>
+        </button>
+        <button class="icecream-pour__sauce icecream-pour__sauce--coffee" type="button" data-topping="coffee" aria-pressed="false">
+          <img src="images/pc_menu_doughnut10.png" width="293" height="292" alt="" draggable="false">
+          <span>봉래 커피초코 딥</span>
+        </button>
+      </div>
+
+      <p class="icecream-pour__status" role="status"></p>
+      <div class="icecream-pour__actions">
+        <a class="icecream-pour__link" href="sub3.html#dip-pairing-title">
+          <span class="icecream-pour__link-label">다양한 디핑 소스 보러가기</span>
+          <span class="icecream-pour__link-arrow" aria-hidden="true">⟶</span>
+        </a>
+      </div>
+      <img class="icecream-pour__ghost" alt="" draggable="false" hidden>
+    </section>
+  </main>
+  <!-- 푸터 -->
+  <footer class="site-footer">
+    <div class="site-footer__panel">
+      <a class="site-footer__logo" href="#top">
+        <img src="images/pc_footer_logo%20(1).png" width="891" height="414" alt="영도도넛, 페이지 맨 위로" loading="lazy">
+      </a>
+      <p class="site-footer__slogan" lang="en">
+        <span>BORN IN YEONGDO, BUSAN.</span>
+        <span>PICK IT. DIP IT. DISCOVER LOCAL.</span>
+      </p>
+      <div class="site-footer__details">
+        <ul class="site-footer__info" aria-label="영도도넛 사업자 정보">
+          <li>주소 : 부산광역시 영도구 영선동4가 994</li>
+          <li>대표자 : 장예람</li>
+          <li>사업자등록번호 : 123-45-67000</li>
+          <li>고객센터 : 051-000-0000</li>
+        </ul>
+        <ul class="site-footer__info" aria-label="영도도넛 이메일 문의">
+          <li>이메일 : <a href="mailto:hello@yeongdodoughnut.com">HELLO@YEONGDODOUGHNUT.COM</a></li>
+          <li>제휴 및 입점 문의 : <a href="mailto:partnership@yeongdodoughnut.com">PARTNERSHIP@YEONGDODOUGHNUT.COM</a></li>
+        </ul>
+      </div>
+      <ul class="site-footer__links" aria-label="영도도넛 연락처와 소셜 미디어">
+        <li>
+          <a href="mailto:hello@yeongdodoughnut.com" aria-label="영도도넛에 이메일 보내기">
+            <img src="images/Mail.png" width="25" height="25" alt="" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/yeongdo_doughnut/" target="_blank" rel="noopener noreferrer"
+            aria-label="영도도넛 인스타그램 (새 탭)">
+            <img src="images/Instagram.png" width="25" height="25" alt="" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a href="https://www.youtube.com/results?search_query=%EC%98%81%EB%8F%84%EB%8F%84%EB%84%9B"
+            aria-label="유튜브에서 영도도넛 검색">
+            <img src="images/Youtube.png" width="25" height="25" alt="" loading="lazy">
+          </a>
+        </li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

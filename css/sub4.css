@@ -1,0 +1,228 @@
+/* SHOP 전용 서체 굵기 */
+@font-face {
+  font-family: "A2z Shop";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/2601-6@1.0/%EC%97%90%EC%9D%B4%ED%88%AC%EC%A7%80%EC%B2%B4-5Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "A2z Shop";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/2601-6@1.0/%EC%97%90%EC%9D%B4%ED%88%AC%EC%A7%80%EC%B2%B4-7Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+/* SHOP 본문 */
+.sub4 {
+  --shop-ink: #61380b;
+  --shop-content-width: 82.5rem;
+  --shop-gutter: clamp(1rem, 3vw, 2rem);
+  background-color: var(--color-cream);
+  color: var(--shop-ink);
+  font-family: "A2z", system-ui, sans-serif;
+}
+
+/* SHOP 메인 비주얼 */
+.sub4 .shop-visual {
+  color: var(--shop-ink);
+}
+
+/* 굿즈 카테고리 탭 */
+.sub4 .shop-products__filters .menu-categories__item {
+  cursor: pointer;
+}
+
+.sub4 .shop-products__filters .menu-categories__item[aria-pressed="true"] {
+  color: var(--menu-categories-active-color);
+}
+
+/* 굿즈 상품 목록 */
+.sub4 .shop-products__name {
+  font-family: "A2z Shop", "A2z", system-ui, sans-serif;
+}
+
+.sub4 .shop-products,
+.sub4 .shop-memory {
+  padding-inline: var(--shop-gutter);
+}
+
+.sub4 .shop-products {
+  padding-block-start: clamp(3.5rem, 7vw, 6.5rem);
+  scroll-margin-block-start: 1.5rem;
+}
+
+.sub4 .shop-products__header {
+  margin-block-end: 3.125rem;
+  text-align: center;
+}
+
+.sub4 .shop-products__title,
+.sub4 .shop-memory__title {
+  margin: 0;
+  font-size: clamp(1.875rem, 4.6vw, 3.625rem);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.08;
+  text-wrap: balance;
+}
+
+.sub4 .shop-products__subtitle,
+.sub4 .shop-memory__description {
+  margin: 0.625rem 0 0;
+  font-size: clamp(0.875rem, 1.7vw, 1.125rem);
+  line-height: 1.55;
+  word-break: keep-all;
+}
+
+.sub4 .shop-products__subtitle {
+  font-weight: 400;
+}
+
+.sub4 .shop-products__status {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  margin: -1px;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.sub4 .shop-products__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.875rem;
+  max-inline-size: var(--shop-content-width);
+  margin-inline: auto;
+}
+
+.sub4 .shop-products__item {
+  min-inline-size: 0;
+}
+
+.sub4 .shop-products__item[data-product="sesame"] { --product-color: #e8dbc7; --ring-origin: 68% 6%; }
+.sub4 .shop-products__item[data-product="coffee"] { --product-color: #eed2bb; --ring-origin: 65% 6%; }
+.sub4 .shop-products__item[data-product="milk"] { --product-color: #dae5ed; --ring-origin: 67% 6%; }
+.sub4 .shop-products__item[data-product="yuzu"] { --product-color: #fae39d; --ring-origin: 65% 6%; }
+.sub4 .shop-products__item[data-product="pencil-case"] { --product-color: #f7d9aa; }
+.sub4 .shop-products__item[data-product="canvas-pouch"] { --product-color: #f2d2c0; }
+.sub4 .shop-products__item[data-product="character-mug"] { --product-color: #f8d58b; }
+.sub4 .shop-products__item[data-product="sesame-yuzu-set"] { --product-color: #f2e0b8; }
+.sub4 .shop-products__item[data-product="coffee-milk-set"] { --product-color: #e9e0c8; }
+
+.sub4 .shop-products__photo {
+  position: relative;
+  display: block;
+  aspect-ratio: 21 / 16;
+  overflow: hidden;
+  border-radius: 1.25rem;
+  background-color: var(--product-color);
+}
+
+.sub4 .shop-products__photo img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  inline-size: 78%;
+  block-size: 74%;
+  margin: auto;
+  object-fit: contain;
+}
+
+.sub4 .shop-products__item[data-category="keyring"] img {
+  inline-size: auto;
+  max-inline-size: 78%;
+  block-size: 76%;
+  transform-origin: var(--ring-origin);
+}
+
+.sub4 .shop-products__item[data-category="pouch"] img {
+  block-size: 66%;
+}
+
+.sub4 .shop-products__name {
+  margin: 0.75rem 0 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.sub4 .shop-products__name-ko {
+  margin: 0.3125rem 0 0;
+  font-size: 0.875rem;
+  font-weight: 300;
+  line-height: 1.4;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+/* 굿즈 카드 호버 효과 */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .sub4 .shop-products__photo img {
+    transition: transform 400ms cubic-bezier(0.22, 0.61, 0.36, 1);
+  }
+
+  .sub4 .shop-products__item[data-category="keyring"]:hover img {
+    transform: scale(1.05);
+    animation: shop-keyring-swing 440ms ease-in-out;
+  }
+
+  .sub4 .shop-products__item:is([data-category="pouch"], [data-category="mug"]):hover img {
+    transform: translateY(-0.625rem) rotate(-4deg);
+  }
+
+  @keyframes shop-keyring-swing {
+    24% { rotate: -6deg; }
+    53% { rotate: 6deg; }
+    76% { rotate: -3deg; }
+  }
+}
+
+/* 하단 브랜드 메시지 */
+.sub4 .shop-memory {
+  padding-block: calc(clamp(3.5rem, 8vw, 7rem) + 1.875rem)
+    calc(clamp(3.25rem, 7vw, 5.5rem) - 1.875rem);
+  text-align: center;
+}
+
+.sub4 .shop-memory__title {
+  max-inline-size: 16ch;
+  margin-inline: auto;
+  font-size: clamp(1.625rem, 3.8vw, 3.125rem);
+}
+
+.sub4 .shop-memory__description {
+  font-weight: 400;
+}
+
+.sub4 .shop-memory__characters {
+  display: block;
+  inline-size: clamp(8rem, 18vw, 12rem);
+  block-size: auto;
+  margin: 0 auto clamp(1rem, 3vw, 1.75rem);
+  object-fit: contain;
+}
+
+@media (max-width: 64em) {
+  .sub4 .shop-products__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* 카드 크기를 유지하면서 화면에서 멀리 떨어진 상품 사진의 렌더링을 미룬다. */
+  .sub4 .shop-products__photo {
+    content-visibility: auto;
+  }
+}
+
+@media (max-width: 48em) {
+  .sub4 .shop-products__grid {
+    gap: 1.5rem clamp(0.75rem, 3.8vw, 1.5rem);
+  }
+
+  .sub4 .shop-products__photo {
+    border-radius: clamp(0.875rem, 4vw, 1.25rem);
+  }
+}

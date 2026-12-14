@@ -1,0 +1,25 @@
+/* 기본 스타일 초기화 */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body,
+ul {
+  margin: 0;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+img {
+  max-inline-size: 100%;
+  block-size: auto;
+}
+
+button {
+  font: inherit;
+}

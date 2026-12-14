@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>도넛칩 | 영도도넛</title>
+  <!-- 파비콘 -->
+  <link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="images/favicon/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="images/favicon/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="images/favicon/icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/favicon/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/main.css">
+  <script src="js/common.js" defer blocking="render"></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <!-- 헤더 -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-header__logo" href="index.html">
+        <img src="images/pc_logo.png" width="150" height="61" alt="영도도넛 홈">
+      </a>
+      <button class="site-header__toggle" type="button" aria-label="주 메뉴"
+        aria-expanded="false" aria-controls="site-navigation">
+        <span class="site-header__toggle-icon" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+      <nav class="site-header__nav" id="site-navigation" aria-label="주 메뉴">
+        <ul class="site-header__links" lang="en">
+          <li><a href="sub3.html" aria-current="true">MENU</a></li>
+          <li><a href="sub1.html">BRAND</a></li>
+          <li><a href="sub4.html">SHOP</a></li>
+          <li><a href="sub2.html">EVENT</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <!-- 도넛칩 본문 -->
+  <main class="sub5">
+    <!-- 도넛칩 비주얼 -->
+    <section class="menu-visual" aria-labelledby="chip-visual-title" lang="en">
+      <svg class="menu-visual__tagline" viewBox="0 0 300 76" role="img" aria-label="Born in Yeongdo">
+        <defs>
+          <path id="chip-visual-arc" d="M 8,66 Q 150,21 292,66"></path>
+          <mask id="chip-visual-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="300" height="76">
+            <path class="menu-visual__reveal" d="M -48,44 Q 150,-2 348,44"
+              pathLength="1" fill="none" stroke="white" stroke-width="108"></path>
+          </mask>
+        </defs>
+        <text text-anchor="middle" textLength="270" lengthAdjust="spacingAndGlyphs" mask="url(#chip-visual-mask)">
+          <textPath href="#chip-visual-arc" startOffset="50%">Born in Yeongdo</textPath>
+        </text>
+      </svg>
+      <h1 class="menu-visual__title" id="chip-visual-title">MENU</h1>
+    </section>
+
+    <!-- 도넛칩 메뉴탭 -->
+    <nav class="menu-categories menu-categories--chip" id="menu-categories" aria-label="메뉴 카테고리">
+      <div class="menu-categories__list" lang="en">
+        <a class="menu-categories__item" href="sub3.html#menu-categories">DOUGHNUT</a>
+        <a class="menu-categories__item" href="icecream.html#menu-categories">ICECREAM</a>
+        <a class="menu-categories__item" href="sub5.html" aria-current="page">CHIP</a>
+        <a class="menu-categories__item" href="sub6.html#menu-categories">DIPPING SAUCE</a>
+      </div>
+    </nav>
+
+    <!-- 도넛칩 제품 슬라이드 -->
+    <section class="chip-products" aria-labelledby="chip-products-title">
+      <h2 class="chip-products__title" id="chip-products-title" lang="en">
+        <span>PICK IT</span>
+        <span>DOUGHNUT CHIP</span>
+      </h2>
+      <p class="chip-products__description">
+        부담 없이 집어 먹다 보면 어느새 한 봉지 뚝딱!<br>
+        바삭한 도넛칩과 달콤·고소·상큼한 딥소스의 조화를 만나보세요.
+      </p>
+      <div class="chip-products__carousel">
+        <ul class="chip-products__list" aria-label="도넛칩 제품"></ul>
+        <div class="chip-products__caption">
+          <h3 class="chip-products__name-en" lang="en">
+            <span>Bongrae Coffee</span>
+            <span>Doughnut Chip</span>
+          </h3>
+          <p class="chip-products__name-ko">봉래커피 도넛칩</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 도넛칩 디핑소스 배너 -->
+    <section class="chip-dip-banner" aria-label="도넛칩 디핑소스 배너">
+      <a class="chip-dip-banner__link" href="sub3.html#dip-pairing-title" aria-label="다양한 디핑소스 보러가기">
+        <div class="chip-dip-banner__mobile-title" lang="en">
+          <span>Pick it! Dip it!</span>
+          <strong>DISCOVER LOCAL.</strong>
+        </div>
+        <picture class="chip-dip-banner__picture">
+          <source media="(max-width: 48em)" srcset="images/pc_menu_chip06%20(1).png">
+          <img src="images/pc_menu_chip%20banner.png" width="1905" height="647"
+            alt="태종대 유자 딥, 봉래 커피초코 딥, 영도 소금 우유 딥" loading="lazy" decoding="async">
+        </picture>
+        <p class="chip-dip-banner__mobile-description">
+          취향대로 콕! 콕! 찍어 먹는 즐거움,<br>
+          다양한 소스 라인업을 만나러 가볼까요?
+        </p>
+        <span class="chip-dip-banner__arrow" aria-hidden="true"></span>
+      </a>
+    </section>
+  </main>
+  <!-- 푸터 -->
+  <footer class="site-footer">
+    <div class="site-footer__panel">
+      <a class="site-footer__logo" href="#top">
+        <img src="images/pc_footer_logo%20(1).png" width="891" height="414" alt="영도도넛, 페이지 맨 위로" loading="lazy">
+      </a>
+      <p class="site-footer__slogan" lang="en">
+        <span>BORN IN YEONGDO, BUSAN.</span>
+        <span>PICK IT. DIP IT. DISCOVER LOCAL.</span>
+      </p>
+      <div class="site-footer__details">
+        <ul class="site-footer__info" aria-label="영도도넛 사업자 정보">
+          <li>주소 : 부산광역시 영도구 영선동4가 994</li>
+          <li>대표자 : 장예람</li>
+          <li>사업자등록번호 : 123-45-67000</li>
+          <li>고객센터 : 051-000-0000</li>
+        </ul>
+        <ul class="site-footer__info" aria-label="영도도넛 이메일 문의">
+          <li>이메일 : <a href="mailto:hello@yeongdodoughnut.com">HELLO@YEONGDODOUGHNUT.COM</a></li>
+          <li>제휴 및 입점 문의 : <a href="mailto:partnership@yeongdodoughnut.com">PARTNERSHIP@YEONGDODOUGHNUT.COM</a></li>
+        </ul>
+      </div>
+      <ul class="site-footer__links" aria-label="영도도넛 연락처와 소셜 미디어">
+        <li>
+          <a href="mailto:hello@yeongdodoughnut.com" aria-label="영도도넛에 이메일 보내기">
+            <img src="images/Mail.png" width="25" height="25" alt="" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/yeongdo_doughnut/" target="_blank" rel="noopener noreferrer"
+            aria-label="영도도넛 인스타그램 (새 탭)">
+            <img src="images/Instagram.png" width="25" height="25" alt="" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a href="https://www.youtube.com/results?search_query=%EC%98%81%EB%8F%84%EB%8F%84%EB%84%9B"
+            aria-label="유튜브에서 영도도넛 검색">
+            <img src="images/Youtube.png" width="25" height="25" alt="" loading="lazy">
+          </a>
+        </li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

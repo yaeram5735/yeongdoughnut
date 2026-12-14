@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>영도도넛</title>
+  <!-- 파비콘 -->
+  <link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="images/favicon/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="images/favicon/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="images/favicon/icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/favicon/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/sub3.css">
+  <script src="js/common.js" defer blocking="render"></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/sub3.js" defer></script>
+</head>
+<body>
+  <!-- 헤더 -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-header__logo" href="index.html">
+        <img src="images/pc_logo.png" width="150" height="61" alt="영도도넛 홈">
+      </a>
+      <button class="site-header__toggle" type="button" aria-label="주 메뉴"
+        aria-expanded="false" aria-controls="site-navigation">
+        <span class="site-header__toggle-icon" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+      <nav class="site-header__nav" id="site-navigation" aria-label="주 메뉴">
+        <ul class="site-header__links" lang="en">
+          <li><a href="sub3.html" aria-current="page">MENU</a></li>
+          <li><a href="sub1.html">BRAND</a></li>
+          <li><a href="sub4.html">SHOP</a></li>
+          <li><a href="sub2.html">EVENT</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <!-- 서브 페이지 본문 -->
+  <main class="sub3">
+    <!-- 도넛 비주얼 -->
+    <section class="menu-visual" aria-labelledby="doughnut-visual-title" lang="en">
+      <svg class="menu-visual__tagline" viewBox="0 0 300 76" role="img" aria-label="Born in Yeongdo">
+        <defs>
+          <path id="doughnut-visual-arc" d="M 8,66 Q 150,21 292,66"></path>
+          <mask id="doughnut-visual-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="300" height="76">
+            <path class="menu-visual__reveal" d="M -48,44 Q 150,-2 348,44"
+              pathLength="1" fill="none" stroke="white" stroke-width="108"></path>
+          </mask>
+        </defs>
+        <text text-anchor="middle" textLength="270" lengthAdjust="spacingAndGlyphs" mask="url(#doughnut-visual-mask)">
+          <textPath href="#doughnut-visual-arc" startOffset="50%">Born in Yeongdo</textPath>
+        </text>
+      </svg>
+      <h1 class="menu-visual__title" id="doughnut-visual-title">MENU</h1>
+    </section>
+
+    <!-- 도넛 메뉴탭과 상품 카드 -->
+    <section class="product-list doughnut-menu" data-menu-products="doughnut" aria-label="상품 메뉴">
+      <nav class="menu-categories" id="menu-categories" aria-label="메뉴 카테고리">
+        <div class="menu-categories__list" lang="en">
+          <a class="menu-categories__item" href="sub3.html" aria-current="page">DOUGHNUT</a>
+          <a class="menu-categories__item" href="icecream.html#menu-categories">ICECREAM</a>
+          <a class="menu-categories__item" href="sub5.html#menu-categories">CHIP</a>
+          <a class="menu-categories__item" href="sub6.html#menu-categories">DIPPING SAUCE</a>
+        </div>
+      </nav>
+
+      <div class="product-list__panel" id="doughnut-menu-panel" aria-labelledby="doughnut-menu-title">
+        <h2 class="product-list__title" id="doughnut-menu-title" lang="en">Doughnut</h2>
+        <ul class="product-list__grid"></ul>
+        <img class="doughnut-menu__mascot" src="images/pc_menu_doughnut05.png" width="398" height="262"
+          alt="" loading="lazy" decoding="async">
+      </div>
+
+      <template class="product-list__card-template">
+        <li>
+          <button class="product-list__card" type="button" aria-pressed="false">
+            <span class="product-list__photo"><img alt="" decoding="async" loading="lazy"></span>
+            <span class="product-list__name">
+              <span class="product-list__name-ko"></span>
+              <span class="product-list__name-en" lang="en"></span>
+            </span>
+          </button>
+        </li>
+      </template>
+    </section>
+
+    <!-- 도넛 슬로건 배너 -->
+    <section class="doughnut-slogan" aria-label="브랜드 슬로건">
+      <p class="doughnut-slogan__accessible" lang="en">Pick it! Dip it! Discover local.</p>
+      <div class="doughnut-slogan__line doughnut-slogan__line--discover" aria-hidden="true" lang="en">
+        <div class="doughnut-slogan__track">
+          <div class="doughnut-slogan__group">
+            <span>DISCOVER LOCAL.</span>
+            <span>DISCOVER LOCAL.</span>
+            <span>DISCOVER LOCAL.</span>
+          </div>
+          <div class="doughnut-slogan__group">
+            <span>DISCOVER LOCAL.</span>
+            <span>DISCOVER LOCAL.</span>
+            <span>DISCOVER LOCAL.</span>
+          </div>
+        </div>
+      </div>
+      <div class="doughnut-slogan__line doughnut-slogan__line--pick" aria-hidden="true" lang="en">
+        <div class="doughnut-slogan__track">
+          <div class="doughnut-slogan__group">
+            <span>Pick it! Dip it!</span>
+            <span>Pick it! Dip it!</span>
+            <span>Pick it! Dip it!</span>
+          </div>
+          <div class="doughnut-slogan__group">
+            <span>Pick it! Dip it!</span>
+            <span>Pick it! Dip it!</span>
+            <span>Pick it! Dip it!</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 도넛 디핑 페어링 -->
+    <section class="dip-pairing" aria-labelledby="dip-pairing-title">
+      <div class="dip-pairing__intro">
+        <h2 class="dip-pairing__title" id="dip-pairing-title" lang="en">
+          <span class="dip-pairing__script">Pick it! Dip it!</span>
+          <span>DISCOVER LOCAL.</span>
+        </h2>
+        <p class="dip-pairing__description">"원하는 도넛과 소스를 골라, 찍어 먹을수록 넓어지는 맛의 즐거움을 경험해 보세요."</p>
+        <a class="dip-pairing__link" href="sub6.html#top" lang="en">SEE THE MENU</a>
+      </div>
+
+      <div class="dip-pairing__viewport">
+        <div class="dip-pairing__track">
+          <div class="dip-pairing__sequence">
+            <ul class="dip-pairing__list" aria-label="도넛 디핑 소스 조합"></ul>
+          </div>
+        </div>
+      </div>
+
+      <template class="dip-pairing__template">
+        <li>
+          <button class="dip-pairing__item" type="button" aria-pressed="false">
+            <img class="dip-pairing__sauce" alt="" width="292" height="292" decoding="async">
+            <img class="dip-pairing__doughnut" src="images/pc_menu_doughnut04.png"
+              alt="" width="272" height="272" decoding="async">
+            <img class="dip-pairing__sauce dip-pairing__sauce--front" alt=""
+              width="292" height="292" decoding="async">
+          </button>
+        </li>
+      </template>
+    </section>
+  </main>
+  <!-- 푸터 -->
+  <footer class="site-footer">
+    <div class="site-footer__panel">
+      <a class="site-footer__logo" href="#top">
+        <img src="images/pc_footer_logo%20(1).png" width="891" height="414" alt="영도도넛, 페이지 맨 위로" loading="lazy">
+      </a>
+      <p class="site-footer__slogan" lang="en">
+        <span>BORN IN YEONGDO, BUSAN.</span>
+        <span>PICK IT. DIP IT. DISCOVER LOCAL.</span>
+      </p>
+      <div class="site-footer__details">
+        <ul class="site-footer__info" aria-label="영도도넛 사업자 정보">
+          <li>주소 : 부산광역시 영도구 영선동4가 994</li>
+          <li>대표자 : 장예람</li>
+          <li>사업자등록번호 : 123-45-67000</li>
+          <li>고객센터 : 051-000-0000</li>
+        </ul>
+        <ul class="site-footer__info" aria-label="영도도넛 이메일 문의">
+          <li>이메일 : <a href="mailto:hello@yeongdodoughnut.com">HELLO@YEONGDODOUGHNUT.COM</a></li>
+          <li>제휴 및 입점 문의 : <a href="mailto:partnership@yeongdodoughnut.com">PARTNERSHIP@YEONGDODOUGHNUT.COM</a></li>
+        </ul>
+      </div>
+      <ul class="site-footer__links" aria-label="영도도넛 연락처와 소셜 미디어">
+        <li>
+          <a href="mailto:hello@yeongdodoughnut.com" aria-label="영도도넛에 이메일 보내기">
+            <img src="images/Mail.png" width="25" height="25" alt="" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/yeongdo_doughnut/" target="_blank" rel="noopener noreferrer"
+            aria-label="영도도넛 인스타그램 (새 탭)">
+            <img src="images/Instagram.png" width="25" height="25" alt="" loading="lazy">
+          </a>
+        </li>
+        <li>
+          <a href="https://www.youtube.com/results?search_query=%EC%98%81%EB%8F%84%EB%8F%84%EB%84%9B"
+            aria-label="유튜브에서 영도도넛 검색">
+            <img src="images/Youtube.png" width="25" height="25" alt="" loading="lazy">
+          </a>
+        </li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
